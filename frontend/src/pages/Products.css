@@ -1,0 +1,236 @@
+.products-page {
+  padding-top: 70px;
+}
+
+.page-badge {
+  display: inline-block;
+  background: rgba(0, 100, 60, 0.1);
+  color: #00643c;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.3rem 1rem;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Hero */
+.products-hero {
+  background: linear-gradient(135deg, #0d2b1f 0%, #00643c 100%);
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.products-hero .page-badge {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.products-hero h1 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 800;
+  color: white;
+  margin-bottom: 0.8rem;
+}
+
+.products-hero p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1rem;
+  max-width: 500px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* Filters */
+.products-filters {
+  background: white;
+  padding: 2rem;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 70px;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.filters-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.7rem 1.2rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.search-input:focus {
+  border-color: #00643c;
+}
+
+.category-tabs {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.cat-tab {
+  padding: 0.4rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  background: white;
+  color: #555;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.cat-tab:hover {
+  border-color: #00643c;
+  color: #00643c;
+}
+
+.cat-tab.active {
+  background: #00643c;
+  border-color: #00643c;
+  color: white;
+}
+
+/* Products Grid */
+.products-grid-section {
+  padding: 3rem 2rem;
+  background: #f8fdf9;
+  min-height: 400px;
+}
+
+.products-grid-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.product-card {
+  background: white;
+  border-radius: 14px;
+  padding: 1.8rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 100, 60, 0.12);
+}
+
+.product-card-icon {
+  font-size: 2rem;
+}
+
+.product-cat-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #00643c;
+  background: rgba(0, 100, 60, 0.08);
+  padding: 0.2rem 0.7rem;
+  border-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  width: fit-content;
+}
+
+.product-card h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0d2b1f;
+}
+
+.product-card p {
+  font-size: 0.87rem;
+  color: #666;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.product-meta {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 0.3rem;
+}
+
+.product-meta span {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.product-enquire-btn {
+  margin-top: 0.5rem;
+  padding: 0.6rem 1rem;
+  background: transparent;
+  border: 1.5px solid #00643c;
+  color: #00643c;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.product-enquire-btn:hover {
+  background: #00643c;
+  color: white;
+}
+
+.no-results {
+  text-align: center;
+  padding: 4rem;
+  color: #888;
+  font-size: 1rem;
+}
+
+/* Note */
+.products-note {
+  background: #fff8e1;
+  padding: 1.5rem 2rem;
+  border-top: 1px solid #ffe082;
+}
+
+.note-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  font-size: 0.88rem;
+  color: #795548;
+  line-height: 1.6;
+}
+
+.note-container span {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .products-filters {
+    position: static;
+  }
+}
